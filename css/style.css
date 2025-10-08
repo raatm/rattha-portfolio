@@ -1,0 +1,15 @@
+body { font-family: sans-serif; margin: 0; background: #f5f5f5; text-align: center; }
+
+header {
+  background-color: #000000;
+  color: white;
+  padding: 30px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.main-img { width: 600px; height: auto; margin-bottom: 10px; border: 2px solid #333; }
+.thumbs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.thumbs img { width: 120px; cursor: pointer; border: 2px solid #999; }
+.thumbs img:hover { border-color: #333; }
+h2 { margin-top: 40px; }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Rattha</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    ยินดีต้อนรับเข้าสู่เว็บไซต์ Rattha
+  </header>
+
+  <!-- บ้าน3D -->
+  <h2>3D House Model</h2>
+  <img id="main-3d" class="main-img" src="images/3d_front.png" alt="3D บ้าน">
+
+  <div class="thumbs">
+    <img src="images/3d_front.png" alt="ด้านหน้า" onclick="showImage('main-3d', this)">
+    <img src="images/3d_back.png" alt="ด้านหลัง" onclick="showImage('main-3d', this)">
+    <img src="images/3d_left.png" alt="ด้านซ้าย" onclick="showImage('main-3d', this)">
+    <img src="images/3d_right.png" alt="ด้านขวา" onclick="showImage('main-3d', this)">
+  </div>
+
+  <!-- แปลน/ภาพด้าน -->
+  <h2>Architectural Drawings</h2>
+  <img id="main-floor" class="main-img" src="images/floorplan.png" alt="แปลนพื้น">
+
+  <div class="thumbs">
+    <img src="images/floorplan.png" alt="แปลนพื้น" onclick="showImage('main-floor', this)">
+    <img src="images/floor_front.jpg" alt="ด้านหน้า" onclick="showImage('main-floor', this)">
+    <img src="images/floor_left.jpg" alt="ด้านซ้าย" onclick="showImage('main-floor', this)">
+    <img src="images/floor_right.jpg" alt="ด้านขวา" onclick="showImage('main-floor', this)">
+  </div>
+
+  <!-- วิดีโอ -->
+  <h2>วิดีโอนำเสนอผลงาน</h2>
+  <video width="600" controls>
+    <source src="video/presentation.mp4" type="video/mp4">
+    เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+  </video>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
